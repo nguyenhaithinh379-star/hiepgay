@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brazil - Nhà Vô Địch Thế Giới 2002</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brasil: {
+                            green: '#009C3B',
+                            yellow: '#FFDF00',
+                            blue: '#002776',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        title: ['"Arial Black"', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow {
+                text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            }
+            .hero-gradient {
+                background: linear-gradient(135deg, #009C3B 0%, #002776 100%);
+            }
+            .card-hover {
+                transition: all 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            }
+            .bg-pattern {
+                background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23FFDF00' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-yellow-50 bg-pattern">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-brasil-green shadow-md">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-3xl">⚽</span>
+                <h1 class="text-xl md:text-2xl font-bold text-white">Brazil 2002</h1>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-white font-medium">
+                <a href="#gioithieu" class="hover:text-brasil-yellow transition-colors">Giới Thiệu</a>
+                <a href="#danhsach" class="hover:text-brasil-yellow transition-colors">Đội Hình</a>
+                <a href="#hanhtrinh" class="hover:text-brasil-yellow transition-colors">Hành Trình</a>
+                <a href="#dacbiet" class="hover:text-brasil-yellow transition-colors">Điểm Nhấn</a>
+            </nav>
+            <button class="md:hidden text-white text-2xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-[80vh] flex items-center py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-white space-y-6">
+                    <h1 class="text-[clamp(2.5rem,6vw,4.5rem)] font-title font-bold leading-tight text-shadow">
+                        NHÀ VÔ ĐỊCH <br> THẾ GIỚI <span class="text-brasil-yellow">2002</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-100 max-w-lg">
+                        Đội tuyển Brazil với "Tam Tấu 3R" đã viết nên một câu chuyện lịch sử tuyệt đẹp tại World Cup Hàn Quốc - Nhật Bản 2002, mang về chức vô địch thứ 5 trong lịch sử bóng đá Brazil.
+                    </p>
+                    <a href="#gioithieu" class="inline-block bg-brasil-yellow text-brasil-blue font-bold px-8 py-3 rounded-full hover:bg-yellow-300 transition-colors shadow-lg">
+                        Khám Phá Hành Trình <i class="fa fa-arrow-down ml-2 animate-bounce inline-block"></i>
+                    </a>
+                </div>
+                <div class="flex justify-center">
+                    <div class="relative">
+                        <div class="absolute -inset-4 bg-brasil-yellow/20 rounded-full blur-xl"></div>
+                        <img src="https://picsum.photos/id/106/500/400" alt="Đội tuyển Brazil 2002" class="relative rounded-lg shadow-2xl w-full max-w-md object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Giới Thiệu -->
+    <section id="gioithieu" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-brasil-blue">Về Giải Đấu & Đội Tuyển</h2>
+                <div class="w-24 h-1 bg-brasil-yellow mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-lg leading-relaxed">
+                    <p>World Cup 2002 là kỳ World Cup đầu tiên được tổ chức tại châu Á và cũng là kỳ đầu tiên có hai nước cùng đăng cai: Hàn Quốc và Nhật Bản.</p>
+                    
+                    <p>Đội tuyển Brazil bước vào giải với sự nghi ngờ từ nhiều phía, nhưng dưới sự dẫn dắt của huấn luyện viên <b>Luiz Felipe Scolari</b>, họ đã chứng minh sức mạnh vượt trội với lối tấn công rực rỡ.</p>
+                    
+                    <p class="text-brasil-green font-semibold">Brazil đã chiến thắng tất cả 7 trận đấu, ghi tổng cộng 18 bàn thắng và chỉ để lọt lưới 4 bàn — một thành tích hoàn hảo!</p>
+                    
+                    <p>Đây là lần thứ 5 Brazil lên ngôi vô địch thế giới, củng cố vị thế "Vua bóng đá" của quốc gia này.</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-6 text-center text-brasil-green">Thông Tin Chung</h3>
+                    <ul class="space-y-4 text-lg">
+                        <li class="flex justify-between border-b pb-2">
+                            <span class="font-medium">Huấn luyện viên:</span>
+                            <span class="text-brasil-blue font-semibold">Luiz Felipe Scolari</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2">
+                            <span class="font-medium">Đội trưởng:</span>
+                            <span class="text-brasil-blue font-semibold">Cafu</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2">
+                            <span class="font-medium">Số trận thắng:</span>
+                            <span class="text-brasil-blue font-semibold">7/7 trận</span>
+                        </li>
+                        <li class="flex justify-between border-b pb-2">
+                            <span class="font-medium">Tổng bàn thắng:</span>
+                            <span class="text-brasil-blue font-semibold">18 bàn</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span class="font-medium">Vua phá lưới giải:</span>
+                            <span class="text-brasil-blue font-semibold">Ronaldo (8 bàn)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Đội Hình Chính -->
+    <section id="danhsach" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-brasil-blue">Đội Hình Nổi Bật</h2>
+                <div class="w-24 h-1 bg-brasil-yellow mx-auto mt-4 rounded-full"></div>
+                <p class="mt-4 text-lg text-gray-600">Đặc biệt là "Tam Tấu 3R" huyền thoại</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Ronaldo -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover text-center">
+                    <div class="w-24 h-24 bg-brasil-green/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">⚽</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-brasil-green">Ronaldo</h3>
+                    <p class="text-gray-500 mb-3">Số 11 - Tiền đạo</p>
+                    <p class="text-gray-700">Vua phá lưới giải với 8 bàn thắng. Hai bàn vào lưới Đức ở trận chung kết, xóa bỏ nỗi ám ảnh World Cup 1998.</p>
+                    <div class="mt-4 font-bold text-brasil-blue">8 bàn thắng ⭐</div>
+                </div>
+
+                <!-- Rivaldo -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover text-center">
+                    <div class="w-24 h-24 bg-brasil-yellow/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">⚽</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-brasil-green">Rivaldo</h3>
+                    <p class="text-gray-500 mb-3">Số 10 - Tiền vệ tấn công</p>
+                    <p class="text-gray-700">Người tổ chức lối chơi tuyệt vời, ghi 5 bàn và có nhiều đường kiến tạo quan trọng trong suốt giải đấu.</p>
+                    <div class="mt-4 font-bold text-brasil-blue">5 bàn thắng ⭐</div>
+                </div>
+
+                <!-- Ronaldinho -->
+                <div class="bg-white rounded-xl shadow-lg p-6 card-hover text-center">
+                    <div class="w-24 h-24 bg-brasil-blue/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">⚽</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-brasil-green">Ronaldinho</h3>
+                    <p class="text-gray-500 mb-3">Số 11 → 7 - Tiền vệ tấn công</p>
+                    <p class="text-gray-700">Màn trình diễn mãn nhãn với kỹ thuật siêu hạng, đặc biệt là bàn thắng phạt góc trực tiếp vào lưới Anh ở tứ kết.</p>
+                    <div class="mt-4 font-bold text-brasil-blue">2 bàn thắng ⭐</div>
+                </div>
+            </div>
+
+            <!-- Các cầu thủ khác -->
+            <h3 class="text-2xl font-bold text-center mb-8 text-brasil-blue">Các Ngôi Sao Khác</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Cafu</h4>
+                    <p class="text-sm text-gray-500">Hậu vệ phải - Đội trưởng</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Roberto Carlos</h4>
+                    <p class="text-sm text-gray-500">Hậu vệ trái</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Lúcio</h4>
+                    <p class="text-sm text-gray-500">Trung vệ</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Edílson</h4>
+                    <p class="text-sm text-gray-500">Tiền đạo dự bị</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Gilberto Silva</h4>
+                    <p class="text-sm text-gray-500">Tiền vệ phòng ngự</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Kléberson</h4>
+                    <p class="text-sm text-gray-500">Tiền vệ trung tâm</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Marcos</h4>
+                    <p class="text-sm text-gray-500">Thủ môn</p>
+                </div>
+                <div class="bg-white p-4 rounded-lg shadow text-center card-hover">
+                    <h4 class="font-bold">Belletti</h4>
+                    <p class="text-sm text-gray-500">Hậu vệ phải dự bị</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hành Trình Vô Địch -->
+    <section id="hanhtrinh" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold text-brasil-blue">Hành Trình Vô Địch Hoàn Hảo</h2>
+                <div class="w-24 h-1 bg-brasil-yellow mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="flex items-center p-4 bg-green-50 rounded-lg border-l-4 border-brasil-green">
+                    <div class="w-16 h-16 rounded-full bg-brasil-green text-white flex items-center justify-center font-bold text-xl mr-4">1</div>
+                    <div>
+                        <h4 class="font-bold">Vòng bảng - Brazil 2-1 Thổ Nhĩ Kỳ</h4>
+                        <p class="text-gray-600">Ra quân khó khăn nhưng vẫn giành chiến thắng</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center p-4 bg-green-50 rounded-lg border-l-4 border-brasil-green">
+                    <div class="w-16 h-16 rounded-full bg-brasil-green text-white flex items-center justify-center font-bold text-xl mr-4">2</div>
+                    <div>
+                        <h4 class="font-bold">Vòng bảng - Brazil 4-0 Trung Quốc</h4>
+                        <p class="text-gray-600">Một trận đấu dễ dàng với màn trình diễn ấn tượng</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center p-4 bg-green-50 rounded-lg border-l-4 border-brasil-green">
+                    <div class="w-16 h-16 rounded-full bg-brasil-green text-white flex items-center justify-center font-bold text-xl mr-4">3</div>
+                    <div>
+                        <h4 class="font-bold">Vòng bảng - Brazil 5-2 Costa Rica</h4>
+                        <p class="text-gray-600">Lọt vào vòng 1/8 với thành tích toàn thắng</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center p-4 bg-green-50 rounded-lg border-l-4 border-brasil-green">
+                    <div class="w-16 h-16 rounded-full bg-brasil-green text-white flex items-center justify-center font-bold text-xl mr-4">4</div>
+                   
